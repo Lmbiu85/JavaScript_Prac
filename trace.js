@@ -13,3 +13,4 @@ function traceSplice(arr1, arr2, index){
     }
     return arrCopy;
 }
+console.log(traceSplice([1, 2], ["a", "b"], 1));
