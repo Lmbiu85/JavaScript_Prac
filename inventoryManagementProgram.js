@@ -23,10 +23,10 @@ function addProduct(prodObj){
         }
     }
     inventory.push({
-        name: product;
+        name: product,
         quantity: Number(prodObj.quantity)
     });
-    console.log(`${newProduct} added to inventory`);
+    console.log(`${product} added to inventory`);
 }
 //A function removes a product from the inventory.
 function removeProduct(proName, proQty){
