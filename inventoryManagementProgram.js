@@ -17,7 +17,9 @@ function addProduct(prodObj){
     for(let i = 0; i < inventory.length;  i++){
         const item  = inventory[i];
         if(item && typeof item.name === "string" && item.name.toLowerCase() === product){
-            
+            item.quantity += Number(prodObj.quantity);
+            console.log(`${item.name} quantity updated`);
+            return;
         }
     }
 }
