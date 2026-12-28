@@ -13,7 +13,13 @@ function findProductIndex(productName){
 }
 //A function that adds products to the inventory if its not present.
 function addProduct(prodObj){
-
+    const product = prodObj.name.toLowerCase();
+    for(let i = 0; i < inventory.length;  i++){
+        const item  = inventory[i];
+        if(item && typeof item.name === "string" && item.name.toLowerCase() === product){
+            
+        }
+    }
 }
 //A function removes a product from the inventory.
 function removeProduct(proName, proQty){
